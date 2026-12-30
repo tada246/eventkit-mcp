@@ -1,0 +1,13 @@
+{
+  "name": "fetch",
+  "private": true,
+  "description": "Web ページを Playwright で開き、本文を Markdown で返す（CSR も取れる）",
+  "scripts": {
+    "setup": "npx playwright install chromium",
+    "serve": "node fetch.mjs serve"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2",
+    "turndown": "^7.2.5"
+  }
+}
